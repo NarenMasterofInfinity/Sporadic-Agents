@@ -1,0 +1,128 @@
+[
+  {
+    "row_id": 2,
+    "action": "mark_as_repeated_header",
+    "source": "cluster",
+    "confidence": 0.96,
+    "reason_code": "clustered_repeated_header",
+    "before": [
+      "Date",
+      "Description",
+      "Amount",
+      "Balance"
+    ],
+    "after": [
+      "Date",
+      "Description",
+      "Amount",
+      "Balance"
+    ],
+    "applied": true,
+    "rolled_back": false
+  },
+  {
+    "row_id": 3,
+    "action": "mark_as_section",
+    "source": "cluster",
+    "confidence": 0.9,
+    "reason_code": "clustered_section_header",
+    "before": [
+      "Section: January activity",
+      "",
+      "",
+      ""
+    ],
+    "after": [
+      "Section: January activity",
+      "",
+      "",
+      ""
+    ],
+    "applied": true,
+    "rolled_back": false
+  },
+  {
+    "row_id": 8,
+    "action": "mark_as_subtotal",
+    "source": "cluster",
+    "confidence": 0.9,
+    "reason_code": "clustered_total_role",
+    "before": [
+      "Subtotal",
+      "Month to date",
+      "2495.25",
+      ""
+    ],
+    "after": [
+      "Subtotal",
+      "Month to date",
+      "2495.25",
+      ""
+    ],
+    "applied": true,
+    "rolled_back": false
+  },
+  {
+    "row_id": 10,
+    "action": "mark_as_footnote",
+    "source": "cluster",
+    "confidence": 0.9,
+    "reason_code": "clustered_footnote_role",
+    "before": [
+      "2024-01-09",
+      "Note",
+      "continued from previous page",
+      ""
+    ],
+    "after": [
+      "2024-01-09",
+      "Note",
+      "continued from previous page",
+      ""
+    ],
+    "applied": true,
+    "rolled_back": false
+  },
+  {
+    "row_id": 12,
+    "action": "mark_as_subtotal",
+    "source": "cluster",
+    "confidence": 0.9,
+    "reason_code": "clustered_total_role",
+    "before": [
+      "2024-01-11",
+      "Total",
+      "1928.85",
+      ""
+    ],
+    "after": [
+      "2024-01-11",
+      "Total",
+      "1928.85",
+      ""
+    ],
+    "applied": true,
+    "rolled_back": false
+  },
+  {
+    "row_id": 14,
+    "action": "mark_as_section",
+    "source": "cluster",
+    "confidence": 0.9,
+    "reason_code": "clustered_section_header",
+    "before": [
+      "Noise row with no useful structure",
+      "",
+      "",
+      ""
+    ],
+    "after": [
+      "Noise row with no useful structure",
+      "",
+      "",
+      ""
+    ],
+    "applied": true,
+    "rolled_back": false
+  }
+]

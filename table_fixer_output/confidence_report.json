@@ -1,0 +1,233 @@
+{
+  "row_count": 15,
+  "column_count": 4,
+  "table_score": {
+    "total": 0.8302,
+    "type_consistency": 0.8671,
+    "role_distribution": 1.0,
+    "anomaly_penalty": 0.4,
+    "totals_consistency": 0.8
+  },
+  "unresolved_rows": [],
+  "row_confidence": {
+    "0": {
+      "role": "data_row",
+      "role_confidence": 0.82,
+      "repair_confidence": 1.0,
+      "status": "unchanged"
+    },
+    "1": {
+      "role": "data_row",
+      "role_confidence": 0.82,
+      "repair_confidence": 1.0,
+      "status": "unchanged"
+    },
+    "2": {
+      "role": "repeated_header",
+      "role_confidence": 0.95,
+      "repair_confidence": 0.96,
+      "status": "repaired"
+    },
+    "3": {
+      "role": "section_header",
+      "role_confidence": 0.8,
+      "repair_confidence": 0.9,
+      "status": "repaired"
+    },
+    "4": {
+      "role": "data_row",
+      "role_confidence": 0.82,
+      "repair_confidence": 1.0,
+      "status": "unchanged"
+    },
+    "5": {
+      "role": "sparse_data_row",
+      "role_confidence": 0.7,
+      "repair_confidence": 1.0,
+      "status": "unchanged"
+    },
+    "6": {
+      "role": "data_row",
+      "role_confidence": 0.82,
+      "repair_confidence": 1.0,
+      "status": "unchanged"
+    },
+    "7": {
+      "role": "data_row",
+      "role_confidence": 0.82,
+      "repair_confidence": 1.0,
+      "status": "unchanged"
+    },
+    "8": {
+      "role": "subtotal_row",
+      "role_confidence": 0.9,
+      "repair_confidence": 0.9,
+      "status": "repaired"
+    },
+    "9": {
+      "role": "data_row",
+      "role_confidence": 0.82,
+      "repair_confidence": 1.0,
+      "status": "unchanged"
+    },
+    "10": {
+      "role": "footnote",
+      "role_confidence": 0.85,
+      "repair_confidence": 0.9,
+      "status": "repaired"
+    },
+    "11": {
+      "role": "data_row",
+      "role_confidence": 0.82,
+      "repair_confidence": 1.0,
+      "status": "unchanged"
+    },
+    "12": {
+      "role": "subtotal_row",
+      "role_confidence": 0.8,
+      "repair_confidence": 0.9,
+      "status": "repaired"
+    },
+    "13": {
+      "role": "data_row",
+      "role_confidence": 0.82,
+      "repair_confidence": 1.0,
+      "status": "unchanged"
+    },
+    "14": {
+      "role": "section_header",
+      "role_confidence": 0.8,
+      "repair_confidence": 0.9,
+      "status": "repaired"
+    }
+  },
+  "cell_confidence": {
+    "0": {
+      "0": 1.0,
+      "1": 1.0,
+      "2": 1.0,
+      "3": 1.0
+    },
+    "1": {
+      "0": 1.0,
+      "1": 1.0,
+      "2": 1.0,
+      "3": 1.0
+    },
+    "2": {
+      "0": 0.96,
+      "1": 0.96,
+      "2": 0.96,
+      "3": 0.96
+    },
+    "3": {
+      "0": 0.9,
+      "1": 0.9,
+      "2": 0.9,
+      "3": 0.9
+    },
+    "4": {
+      "0": 1.0,
+      "1": 1.0,
+      "2": 1.0,
+      "3": 1.0
+    },
+    "5": {
+      "0": 1.0,
+      "1": 1.0,
+      "2": 1.0,
+      "3": 1.0
+    },
+    "6": {
+      "0": 1.0,
+      "1": 1.0,
+      "2": 1.0,
+      "3": 1.0
+    },
+    "7": {
+      "0": 1.0,
+      "1": 1.0,
+      "2": 1.0,
+      "3": 1.0
+    },
+    "8": {
+      "0": 0.9,
+      "1": 0.9,
+      "2": 0.9,
+      "3": 0.9
+    },
+    "9": {
+      "0": 1.0,
+      "1": 1.0,
+      "2": 1.0,
+      "3": 1.0
+    },
+    "10": {
+      "0": 0.9,
+      "1": 0.9,
+      "2": 0.9,
+      "3": 0.9
+    },
+    "11": {
+      "0": 1.0,
+      "1": 1.0,
+      "2": 1.0,
+      "3": 1.0
+    },
+    "12": {
+      "0": 0.9,
+      "1": 0.9,
+      "2": 0.9,
+      "3": 0.9
+    },
+    "13": {
+      "0": 1.0,
+      "1": 1.0,
+      "2": 1.0,
+      "3": 1.0
+    },
+    "14": {
+      "0": 0.9,
+      "1": 0.9,
+      "2": 0.9,
+      "3": 0.9
+    }
+  },
+  "candidate_summaries": [
+    {
+      "candidate": "A_minimal_repair",
+      "score": 0.8302,
+      "row_count": 15,
+      "column_count": 4,
+      "selected": true
+    },
+    {
+      "candidate": "B_row_merge_heavy",
+      "score": 0.8302,
+      "row_count": 15,
+      "column_count": 4,
+      "selected": false
+    },
+    {
+      "candidate": "C_shift_corrected",
+      "score": 0.8302,
+      "row_count": 15,
+      "column_count": 4,
+      "selected": false
+    },
+    {
+      "candidate": "D_split_cell_corrected",
+      "score": 0.8302,
+      "row_count": 15,
+      "column_count": 4,
+      "selected": false
+    },
+    {
+      "candidate": "E_column_merge_corrected",
+      "score": 0.8302,
+      "row_count": 15,
+      "column_count": 4,
+      "selected": false
+    }
+  ]
+}
