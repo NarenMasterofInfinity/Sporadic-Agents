@@ -1,0 +1,9 @@
+Date,Description,Amount,Balance
+2024-06-01,Opening balance 0.00,,1200.00
+2024-06-02,Coffee shop -4.75,,1195.25
+2024-06-03,Payroll USD 2500.00,,3695.25
+2024-06-04,Rent (-1200.00),,2495.25
+2024-06-05,Refund customer reversal +25.00,,2520.25
+2024-06-06,Transfer to savings 500.00 DR,,2020.25
+2024-06-07,Interest credit 1.05,,2021.30
+2024-06-08,ACH CREDIT payroll 1250.00,,3271.30
